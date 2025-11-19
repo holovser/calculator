@@ -14,4 +14,6 @@ public class Main {
         log.info("Result = {}", Double.toString(inputService.getResult()));
 
     }
+
+    
 }
